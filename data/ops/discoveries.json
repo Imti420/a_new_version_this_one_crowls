@@ -2663,5 +2663,18 @@
     "universityId": "jnu",
     "shortName": "JnU",
     "downloaded": false
+  },
+  {
+    "url": "https://baust.edu.bd/archive/notices/admission-test-result",
+    "foundOn": "https://baust.edu.bd/",
+    "foundAt": "2026-11-29T14:32:40.411Z",
+    "title": "Admission Test Result",
+    "kind": "page",
+    "score": 9,
+    "sameSite": true,
+    "id": "baust:https://baust.edu.bd/archive/notices/admission-test-result",
+    "universityId": "baust",
+    "shortName": "BAUST",
+    "downloaded": false
   }
 ]
