@@ -2650,5 +2650,18 @@
     "universityId": "bmu-med",
     "shortName": "BMU",
     "downloaded": false
+  },
+  {
+    "url": "https://jnu.ac.bd/newsite/newsdetails/139385",
+    "foundOn": "https://www.jnu.ac.bd/",
+    "foundAt": "2026-11-29T05:40:46.693Z",
+    "title": "জগন্নাথ বিশ্ববিদ্যালয়ে ২০২৬-২৭ শিক্ষাবর্ষে স্নাতক ও বিবিএ ১ম বর্ষের ভর্তির অনলাইন আবেদন কার্যক্রম উদ্বোধন",
+    "kind": "page",
+    "score": 7,
+    "sameSite": true,
+    "id": "jnu:https://jnu.ac.bd/newsite/newsdetails/139385",
+    "universityId": "jnu",
+    "shortName": "JnU",
+    "downloaded": false
   }
 ]
