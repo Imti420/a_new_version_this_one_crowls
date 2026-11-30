@@ -2676,5 +2676,18 @@
     "universityId": "baust",
     "shortName": "BAUST",
     "downloaded": false
+  },
+  {
+    "url": "https://baust.edu.bd/archive/notices/admission-test-result-winter-2027",
+    "foundOn": "https://baust.edu.bd/",
+    "foundAt": "2026-11-30T13:02:53.939Z",
+    "title": "Admission Test Result (Winter 2027)",
+    "kind": "page",
+    "score": 9,
+    "sameSite": true,
+    "id": "baust:https://baust.edu.bd/archive/notices/admission-test-result-winter-2027",
+    "universityId": "baust",
+    "shortName": "BAUST",
+    "downloaded": false
   }
 ]
