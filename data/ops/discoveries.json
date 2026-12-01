@@ -2689,5 +2689,70 @@
     "universityId": "baust",
     "shortName": "BAUST",
     "downloaded": false
+  },
+  {
+    "url": "https://www.iiuc.ac.bd/web/news/474",
+    "foundOn": "https://www.iiuc.ac.bd/",
+    "foundAt": "2026-12-01T22:02:07.487Z",
+    "title": "December 1, 2026 আইআইইউসির স্প্রিং-২০২৭ সেমিস্টারের ভর্তি পরীক্ষা সম্পন্ন",
+    "kind": "page",
+    "score": 10,
+    "sameSite": true,
+    "id": "iiuc:https://www.iiuc.ac.bd/web/news/474",
+    "universityId": "iiuc",
+    "shortName": "IIUC",
+    "downloaded": false
+  },
+  {
+    "url": "https://www.ru.ac.bd/ier/wp-content/uploads/sites/60/2026/12/ier_pgdad_27.pdf",
+    "foundOn": "https://www.ru.ac.bd/blog/notice/%e0%a6%aa%e0%a6%bf%e0%a6%9c%e0%a6%bf%e0%a6%a1%e0%a6%bf%e0%a6%8f%e0%a6%a1-%e0%a6%ac%e0%a6%bf%e0%a6%8f%e0%a6%a1-%e0%a6%b8%e0%a6%ae%e0%a6%ae%e0%a6%be%e0%a6%a8-%e0%a7%a8%e0%a7%af%e0%a6%a4%e0%a6%ae/",
+    "foundAt": "2026-12-01T22:02:51.480Z",
+    "title": "View / Download Circular",
+    "kind": "pdf",
+    "score": 6,
+    "sameSite": true,
+    "id": "ru:https://www.ru.ac.bd/ier/wp-content/uploads/sites/60/2026/12/ier_pgdad_27.pdf",
+    "universityId": "ru",
+    "shortName": "RU",
+    "downloaded": false
+  },
+  {
+    "url": "https://www.ru.ac.bd/blog/notice/%e0%a6%aa%e0%a6%bf%e0%a6%9c%e0%a6%bf%e0%a6%a1%e0%a6%bf%e0%a6%8f%e0%a6%a1-%e0%a6%ac%e0%a6%bf%e0%a6%8f%e0%a6%a1-%e0%a6%b8%e0%a6%ae%e0%a6%ae%e0%a6%be%e0%a6%a8-%e0%a7%a8%e0%a7%af%e0%a6%a4%e0%a6%ae",
+    "foundOn": "https://www.ru.ac.bd/",
+    "foundAt": "2026-12-01T22:02:51.481Z",
+    "title": "পিজিডিএড (বিএড সমমান)-২৯তম ব্যাচ (সেশন: জানুয়ারি’২০২৭-ডিসেম্বর’২০২৭) ও এমএড (সান্ধ্যকালীন) ১০তম ব্যাচ (সেশন: জানুয়ারি’২০২৭-ডিসেম্বর’২০২৭) প্রোগ্রামে পুনঃ ভর্তি বিজ্ঞপ্তি",
+    "kind": "page",
+    "score": 13,
+    "sameSite": true,
+    "id": "ru:https://www.ru.ac.bd/blog/notice/%e0%a6%aa%e0%a6%bf%e0%a6%9c%e0%a6%bf%e0%a6%a1%e0%a6%bf%e0%a6%8f%e0%a6%a1-%e0%a6%ac%e0%a6%bf%e0%a6%8f%e0%a6%a1-%e0%a6%b8%e0%a6%ae%e0%a6%ae%e0%a6%",
+    "universityId": "ru",
+    "shortName": "RU",
+    "downloaded": false
+  },
+  {
+    "url": "https://www.ru.ac.bd/english/wp-content/uploads/sites/71/2026/11/14th-Batch-EMA-Circular20261125_14490197.pdf",
+    "foundOn": "https://www.ru.ac.bd/blog/notice/%e0%a6%87%e0%a6%82%e0%a6%b0%e0%a7%87%e0%a6%9c%e0%a7%80-%e0%a6%ac%e0%a6%bf%e0%a6%ad%e0%a6%be%e0%a6%97%e0%a7%87-%e0%a6%b8%e0%a6%a8%e0%a7%8d%e0%a6%a7%e0%a7%8d%e0%a6%af%e0%a6%be%e0%a6%95%e0%a6%be%e0%a6%b2/",
+    "foundAt": "2026-12-01T22:02:54.011Z",
+    "title": "View / Download Circular",
+    "kind": "pdf",
+    "score": 6,
+    "sameSite": true,
+    "id": "ru:https://www.ru.ac.bd/english/wp-content/uploads/sites/71/2026/11/14th-Batch-EMA-Circular20261125_14490197.pdf",
+    "universityId": "ru",
+    "shortName": "RU",
+    "downloaded": false
+  },
+  {
+    "url": "https://www.ru.ac.bd/blog/notice/%e0%a6%87%e0%a6%82%e0%a6%b0%e0%a7%87%e0%a6%9c%e0%a7%80-%e0%a6%ac%e0%a6%bf%e0%a6%ad%e0%a6%be%e0%a6%97%e0%a7%87-%e0%a6%b8%e0%a6%a8%e0%a7%8d%e0%a6%a7%e0%a7%8d%e0%a6%af%e0%a6%be%e0%a6%95%e0%a6%be%e0%a6%b2",
+    "foundOn": "https://www.ru.ac.bd/",
+    "foundAt": "2026-12-01T22:02:54.012Z",
+    "title": "ইংরেজী বিভাগে সন্ধ্যাকালীন এম.এ. ইন ইংলিশ এবং এম.এ.ইন ই. এল. টি. প্রোগ্রামে ১৪ তম ব্যাচের ভর্তি বিজ্ঞপ্তি",
+    "kind": "page",
+    "score": 13,
+    "sameSite": true,
+    "id": "ru:https://www.ru.ac.bd/blog/notice/%e0%a6%87%e0%a6%82%e0%a6%b0%e0%a7%87%e0%a6%9c%e0%a7%80-%e0%a6%ac%e0%a6%bf%e0%a6%ad%e0%a6%be%e0%a6%97%e0%a7%87-%e0%a6%b8%e0%a6%a8%e0%a7%8d%e0%a6%",
+    "universityId": "ru",
+    "shortName": "RU",
+    "downloaded": false
   }
 ]
