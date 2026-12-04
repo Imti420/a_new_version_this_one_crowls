@@ -2806,5 +2806,31 @@
     "universityId": "ulab",
     "shortName": "ULAB",
     "downloaded": false
+  },
+  {
+    "url": "https://www.butex.edu.bd/wp-content/uploads/2026/12/CamScanner-04-12-2026-19.08.pdf",
+    "foundOn": "https://www.butex.edu.bd/result-of-msc-in-textile-engineering-admission-test-session-2027/",
+    "foundAt": "2026-12-04T18:34:18.427Z",
+    "title": "Download Result of MSc Admission Test",
+    "kind": "pdf",
+    "score": 10,
+    "sameSite": true,
+    "id": "butex:https://www.butex.edu.bd/wp-content/uploads/2026/12/CamScanner-04-12-2026-19.08.pdf",
+    "universityId": "butex",
+    "shortName": "BUTEX",
+    "downloaded": false
+  },
+  {
+    "url": "https://www.butex.edu.bd/result-of-msc-in-textile-engineering-admission-test-session-2027",
+    "foundOn": "https://www.butex.edu.bd/homepage/",
+    "foundAt": "2026-12-04T18:34:18.428Z",
+    "title": "Result of MSc in Textile Engineering Admission Test (Session-2027)",
+    "kind": "page",
+    "score": 8,
+    "sameSite": true,
+    "id": "butex:https://www.butex.edu.bd/result-of-msc-in-textile-engineering-admission-test-session-2027",
+    "universityId": "butex",
+    "shortName": "BUTEX",
+    "downloaded": false
   }
 ]
