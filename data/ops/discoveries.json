@@ -2780,5 +2780,31 @@
     "universityId": "bmu-med",
     "shortName": "BMU",
     "downloaded": false
+  },
+  {
+    "url": "https://ulab.edu.bd/sites/default/files/uploads/2026/12/04/Spring-2027-UG-Admission-Test-Result.pdf",
+    "foundOn": "https://ulab.edu.bd/2026/12/04/undergraduate-admission-test-result-spring-2027",
+    "foundAt": "2026-12-04T10:01:58.192Z",
+    "title": "Click here",
+    "kind": "pdf",
+    "score": 5,
+    "sameSite": true,
+    "id": "ulab:https://ulab.edu.bd/sites/default/files/uploads/2026/12/04/Spring-2027-UG-Admission-Test-Result.pdf",
+    "universityId": "ulab",
+    "shortName": "ULAB",
+    "downloaded": false
+  },
+  {
+    "url": "https://ulab.edu.bd/2026/12/04/undergraduate-admission-test-result-spring-2027",
+    "foundOn": "https://ulab.edu.bd/",
+    "foundAt": "2026-12-04T10:01:58.193Z",
+    "title": "Undergraduate Admission Test Result Spring 2027",
+    "kind": "page",
+    "score": 14,
+    "sameSite": true,
+    "id": "ulab:https://ulab.edu.bd/2026/12/04/undergraduate-admission-test-result-spring-2027",
+    "universityId": "ulab",
+    "shortName": "ULAB",
+    "downloaded": false
   }
 ]
