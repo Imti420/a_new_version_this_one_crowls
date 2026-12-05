@@ -2832,5 +2832,18 @@
     "universityId": "butex",
     "shortName": "BUTEX",
     "downloaded": false
+  },
+  {
+    "url": "https://www.bmu.ac.bd/notice/2029?from=all",
+    "foundOn": "https://www.bmu.ac.bd/",
+    "foundAt": "2026-12-05T09:03:49.393Z",
+    "title": "05 Dec 2026 Admission Test Result of MD/MS Phase-A Residency Program March 2027 (Faculty of Basic Science &amp; Paraclinical Science) NEW",
+    "kind": "page",
+    "score": 9,
+    "sameSite": true,
+    "id": "bmu-med:https://www.bmu.ac.bd/notice/2029?from=all",
+    "universityId": "bmu-med",
+    "shortName": "BMU",
+    "downloaded": false
   }
 ]
