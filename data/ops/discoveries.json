@@ -2897,5 +2897,31 @@
     "universityId": "neu",
     "shortName": "NeU",
     "downloaded": false
+  },
+  {
+    "url": "https://neu.ac.bd/wp-content/uploads/2026/12/Circular-GST-2026-27.pdf",
+    "foundOn": "https://neu.ac.bd/gst-notice/",
+    "foundAt": "2026-12-06T13:26:12.211Z",
+    "title": "Click here to download the file.",
+    "kind": "pdf",
+    "score": 6,
+    "sameSite": true,
+    "id": "neu:https://neu.ac.bd/wp-content/uploads/2026/12/Circular-GST-2026-27.pdf",
+    "universityId": "neu",
+    "shortName": "NeU",
+    "downloaded": false
+  },
+  {
+    "url": "https://www.uftb.ac.bd/uploads/topics/17965516368817.pdf",
+    "foundOn": "https://www.uftb.ac.bd/",
+    "foundAt": "2026-12-06T13:28:52.678Z",
+    "title": "GST গুচ্ছভূক্ত সমন্বিত ভর্তি পরীক্ষা ২০২৬-২৭ বিষয়ভিত্তিক আসন সংখ্যা ও অনুষদের ভর্তির শর্তাবলী",
+    "kind": "pdf",
+    "score": 16,
+    "sameSite": true,
+    "id": "uftb:https://www.uftb.ac.bd/uploads/topics/17965516368817.pdf",
+    "universityId": "uftb",
+    "shortName": "UFTB",
+    "downloaded": false
   }
 ]
