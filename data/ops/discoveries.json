@@ -2845,5 +2845,57 @@
     "universityId": "bmu-med",
     "shortName": "BMU",
     "downloaded": false
+  },
+  {
+    "url": "https://jnu.ac.bd/newsite/newsdetails/139429",
+    "foundOn": "https://www.jnu.ac.bd/",
+    "foundAt": "2026-12-06T04:12:41.756Z",
+    "title": "জগন্নাথ বিশ্ববিদ্যালয়ের মাইক্রোবায়োলজি বিভাগের এমএসসি (প্রফেশনাল প্রোগ্রাম) ভর্তি পরীক্ষা অনুষ্ঠিত",
+    "kind": "page",
+    "score": 10,
+    "sameSite": true,
+    "id": "jnu:https://jnu.ac.bd/newsite/newsdetails/139429",
+    "universityId": "jnu",
+    "shortName": "JnU",
+    "downloaded": false
+  },
+  {
+    "url": "https://neu.ac.bd/wp-content/uploads/2026/12/GST-Admission-circular.pdf",
+    "foundOn": "https://neu.ac.bd/gst-notice/",
+    "foundAt": "2026-12-06T04:13:19.931Z",
+    "title": "Click here to download the file.",
+    "kind": "pdf",
+    "score": 9,
+    "sameSite": true,
+    "id": "neu:https://neu.ac.bd/wp-content/uploads/2026/12/GST-Admission-circular.pdf",
+    "universityId": "neu",
+    "shortName": "NeU",
+    "downloaded": false
+  },
+  {
+    "url": "https://neu.ac.bd/gst-notice/feed",
+    "foundOn": "https://neu.ac.bd/gst-notice/",
+    "foundAt": "2026-12-06T04:13:19.931Z",
+    "title": "RSS or Atom feed",
+    "kind": "feed",
+    "score": 4,
+    "sameSite": true,
+    "id": "neu:https://neu.ac.bd/gst-notice/feed",
+    "universityId": "neu",
+    "shortName": "NeU",
+    "downloaded": false
+  },
+  {
+    "url": "https://neu.ac.bd/gst-notice",
+    "foundOn": "https://neu.ac.bd/",
+    "foundAt": "2026-12-06T04:13:19.932Z",
+    "title": "GST(General, Science &#038; Technology) গুচ্ছভুক্ত বিশ্ববিদ্যালয়সমূহের স্নাতক ১ম বর্ষ সমন্বিত ভর্তি পরীক্ষা সংক্রান্ত বিজ্ঞপ্তি",
+    "kind": "page",
+    "score": 11,
+    "sameSite": true,
+    "id": "neu:https://neu.ac.bd/gst-notice",
+    "universityId": "neu",
+    "shortName": "NeU",
+    "downloaded": false
   }
 ]
