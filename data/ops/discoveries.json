@@ -2923,5 +2923,70 @@
     "universityId": "uftb",
     "shortName": "UFTB",
     "downloaded": false
+  },
+  {
+    "url": "https://www.uap-bd.edu/admission-test-results/bce_written07122026.pdf",
+    "foundOn": "https://www.uap-bd.edu/admission_test_results.php",
+    "foundAt": "2026-12-07T12:11:22.895Z",
+    "title": "Civil Engineering Bachelor of Civil Engineering (Slot-2) NEW",
+    "kind": "pdf",
+    "score": 5,
+    "sameSite": true,
+    "id": "uap:https://www.uap-bd.edu/admission-test-results/bce_written07122026.pdf",
+    "universityId": "uap",
+    "shortName": "UAP",
+    "downloaded": false
+  },
+  {
+    "url": "https://www.uap-bd.edu/admission-test-results/cse_written07122026.pdf",
+    "foundOn": "https://www.uap-bd.edu/admission_test_results.php",
+    "foundAt": "2026-12-07T12:11:22.895Z",
+    "title": "CSE Bachelor of Computer Science and Engineering (Slot-2) NEW",
+    "kind": "pdf",
+    "score": 5,
+    "sameSite": true,
+    "id": "uap:https://www.uap-bd.edu/admission-test-results/cse_written07122026.pdf",
+    "universityId": "uap",
+    "shortName": "UAP",
+    "downloaded": false
+  },
+  {
+    "url": "https://www.uap-bd.edu/admission-test-results/bce_waiting07122026.pdf",
+    "foundOn": "https://www.uap-bd.edu/admission_test_results.php",
+    "foundAt": "2026-12-07T12:11:22.895Z",
+    "title": "Civil Engineering Bachelor of Civil Engineering (Slot-2) - Waiting List NEW",
+    "kind": "pdf",
+    "score": 5,
+    "sameSite": true,
+    "id": "uap:https://www.uap-bd.edu/admission-test-results/bce_waiting07122026.pdf",
+    "universityId": "uap",
+    "shortName": "UAP",
+    "downloaded": false
+  },
+  {
+    "url": "https://www.ru.ac.bd/wp-content/uploads/2026/12/Readmission_159th_28.10.2026.pdf",
+    "foundOn": "https://www.ru.ac.bd/blog/notice/%e0%a6%b0%e0%a6%be%e0%a6%9c%e0%a6%b6%e0%a6%be%e0%a6%b9%e0%a7%80-%e0%a6%ac%e0%a6%bf%e0%a6%b6%e0%a7%8d%e0%a6%ac%e0%a6%ac%e0%a6%bf%e0%a6%a6%e0%a7%8d%e0%a6%af%e0%a6%be%e0%a6%b2%e0%a6%af%e0%a6%bc-21/",
+    "foundAt": "2026-12-07T12:13:26.929Z",
+    "title": "View / Download Circular",
+    "kind": "pdf",
+    "score": 9,
+    "sameSite": true,
+    "id": "ru:https://www.ru.ac.bd/wp-content/uploads/2026/12/Readmission_159th_28.10.2026.pdf",
+    "universityId": "ru",
+    "shortName": "RU",
+    "downloaded": false
+  },
+  {
+    "url": "https://www.ru.ac.bd/blog/notice/%e0%a6%b0%e0%a6%be%e0%a6%9c%e0%a6%b6%e0%a6%be%e0%a6%b9%e0%a7%80-%e0%a6%ac%e0%a6%bf%e0%a6%b6%e0%a7%8d%e0%a6%ac%e0%a6%ac%e0%a6%bf%e0%a6%a6%e0%a7%8d%e0%a6%af%e0%a6%be%e0%a6%b2%e0%a6%af%e0%a6%bc-21",
+    "foundOn": "https://www.ru.ac.bd/",
+    "foundAt": "2026-12-07T12:13:26.930Z",
+    "title": "রাজশাহী বিশ্ববিদ্যালয় এমফিল/পিএইচডি কোর্সে পুনঃভর্তির বিজ্ঞপ্তি",
+    "kind": "page",
+    "score": 5,
+    "sameSite": true,
+    "id": "ru:https://www.ru.ac.bd/blog/notice/%e0%a6%b0%e0%a6%be%e0%a6%9c%e0%a6%b6%e0%a6%be%e0%a6%b9%e0%a7%80-%e0%a6%ac%e0%a6%bf%e0%a6%b6%e0%a7%8d%e0%a6%ac%e0%a6%ac%e0%a6%bf%e0%a6%a6%e0%a7%8",
+    "universityId": "ru",
+    "shortName": "RU",
+    "downloaded": false
   }
 ]
