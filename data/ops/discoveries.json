@@ -3183,5 +3183,57 @@
     "universityId": "neu",
     "shortName": "NeU",
     "downloaded": false
+  },
+  {
+    "url": "https://rub.ac.bd/assets/files/admissiondoc/S2026-27/Eligibility_Criteria_26-27.pdf",
+    "foundOn": "https://rub.ac.bd/gst-admission.php",
+    "foundAt": "2026-12-09T22:52:23.935Z",
+    "title": "GST গুচ্ছভূক্ত সমন্বিত ভর্তি পরীক্ষা ২০২৬-২৭ এ রবীন্দ্র বিশ্ববিদ্যালয়, বাংলাদেশ-এর বিভাগসমূহের আসন সংখ্যা ও বিষয়ভিত্তিক ভর্তির শর্তাবলী",
+    "kind": "pdf",
+    "score": 19,
+    "sameSite": true,
+    "id": "rub:https://rub.ac.bd/assets/files/admissiondoc/S2026-27/Eligibility_Criteria_26-27.pdf",
+    "universityId": "rub",
+    "shortName": "RUB",
+    "downloaded": false
+  },
+  {
+    "url": "https://www.uap-bd.edu/admission-test-results/bba_final09122026.pdf",
+    "foundOn": "https://www.uap-bd.edu/admission_test_results.php",
+    "foundAt": "2026-12-09T23:00:35.695Z",
+    "title": "BBA Bachelor of Business Administration (Slot-2) NEW",
+    "kind": "pdf",
+    "score": 5,
+    "sameSite": true,
+    "id": "uap:https://www.uap-bd.edu/admission-test-results/bba_final09122026.pdf",
+    "universityId": "uap",
+    "shortName": "UAP",
+    "downloaded": false
+  },
+  {
+    "url": "https://www.uap-bd.edu/admission-test-results/arch_final09122026.pdf",
+    "foundOn": "https://www.uap-bd.edu/admission_test_results.php",
+    "foundAt": "2026-12-09T23:00:35.695Z",
+    "title": "ARCH Bachelor of Architecture NEW",
+    "kind": "pdf",
+    "score": 5,
+    "sameSite": true,
+    "id": "uap:https://www.uap-bd.edu/admission-test-results/arch_final09122026.pdf",
+    "universityId": "uap",
+    "shortName": "UAP",
+    "downloaded": false
+  },
+  {
+    "url": "https://www.uap-bd.edu/admission-test-results/cse_final09122026.pdf",
+    "foundOn": "https://www.uap-bd.edu/admission_test_results.php",
+    "foundAt": "2026-12-09T23:00:35.695Z",
+    "title": "CSE Bachelor of Computer Science and Engineering (Slot-2) NEW",
+    "kind": "pdf",
+    "score": 5,
+    "sameSite": true,
+    "id": "uap:https://www.uap-bd.edu/admission-test-results/cse_final09122026.pdf",
+    "universityId": "uap",
+    "shortName": "UAP",
+    "downloaded": false
   }
 ]
