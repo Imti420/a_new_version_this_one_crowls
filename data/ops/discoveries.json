@@ -3235,5 +3235,70 @@
     "universityId": "uap",
     "shortName": "UAP",
     "downloaded": false
+  },
+  {
+    "url": "https://www.butex.edu.bd/wp-content/uploads/2026/12/MBA-admission-test-result.pdf",
+    "foundOn": "https://www.butex.edu.bd/result-of-mba-in-textiles-admission-test-session-january-2027/",
+    "foundAt": "2026-12-13T16:18:54.782Z",
+    "title": "Download MBA Admission Test Result",
+    "kind": "pdf",
+    "score": 10,
+    "sameSite": true,
+    "id": "butex:https://www.butex.edu.bd/wp-content/uploads/2026/12/MBA-admission-test-result.pdf",
+    "universityId": "butex",
+    "shortName": "BUTEX",
+    "downloaded": false
+  },
+  {
+    "url": "https://www.butex.edu.bd/result-of-mba-in-textiles-admission-test-session-january-2027",
+    "foundOn": "https://www.butex.edu.bd/homepage/",
+    "foundAt": "2026-12-13T16:18:54.783Z",
+    "title": "Result of MBA in Textiles Admission Test (Session-January, 2027)",
+    "kind": "page",
+    "score": 8,
+    "sameSite": true,
+    "id": "butex:https://www.butex.edu.bd/result-of-mba-in-textiles-admission-test-session-january-2027",
+    "universityId": "butex",
+    "shortName": "BUTEX",
+    "downloaded": false
+  },
+  {
+    "url": "https://neu.ac.bd/3rd-year-admission/feed",
+    "foundOn": "https://neu.ac.bd/3rd-year-admission/",
+    "foundAt": "2026-12-13T16:23:05.008Z",
+    "title": "RSS or Atom feed",
+    "kind": "feed",
+    "score": 4,
+    "sameSite": true,
+    "id": "neu:https://neu.ac.bd/3rd-year-admission/feed",
+    "universityId": "neu",
+    "shortName": "NeU",
+    "downloaded": false
+  },
+  {
+    "url": "https://neu.ac.bd/3rd-year-admission",
+    "foundOn": "https://neu.ac.bd/",
+    "foundAt": "2026-12-13T16:23:05.008Z",
+    "title": "ইংরেজি বিভাগের ২০২২-২৩ শিক্ষাবর্ষের ৩য় বর্ষের ভর্তি বিজ্ঞপ্তি",
+    "kind": "page",
+    "score": 15,
+    "sameSite": true,
+    "id": "neu:https://neu.ac.bd/3rd-year-admission",
+    "universityId": "neu",
+    "shortName": "NeU",
+    "downloaded": false
+  },
+  {
+    "url": "https://hstu.ac.bd/uploads/admission_2027/admission_circular_27.pdf",
+    "foundOn": "https://www.hstu.ac.bd/",
+    "foundAt": "2026-12-13T16:24:46.917Z",
+    "title": "Undergraduate Admission Circular 2027",
+    "kind": "pdf",
+    "score": 23,
+    "sameSite": true,
+    "id": "hstu:https://hstu.ac.bd/uploads/admission_2027/admission_circular_27.pdf",
+    "universityId": "hstu",
+    "shortName": "HSTU",
+    "downloaded": false
   }
 ]
