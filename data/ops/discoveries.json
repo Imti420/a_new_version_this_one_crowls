@@ -3300,5 +3300,44 @@
     "universityId": "hstu",
     "shortName": "HSTU",
     "downloaded": false
+  },
+  {
+    "url": "https://hstu.ac.bd/uploads/admission_2027/admission_circular_updated_13_12_26.pdf",
+    "foundOn": "https://www.hstu.ac.bd/",
+    "foundAt": "2026-12-15T22:06:52.964Z",
+    "title": "Undergraduate Admission Circular 2027",
+    "kind": "pdf",
+    "score": 23,
+    "sameSite": true,
+    "id": "hstu:https://hstu.ac.bd/uploads/admission_2027/admission_circular_updated_13_12_26.pdf",
+    "universityId": "hstu",
+    "shortName": "HSTU",
+    "downloaded": false
+  },
+  {
+    "url": "https://www.uftb.ac.bd/uploads/topics/17973340877924.pdf",
+    "foundOn": "https://www.uftb.ac.bd/",
+    "foundAt": "2026-12-15T22:07:59.981Z",
+    "title": "স্নাতকোত্তর প্রোগ্রামের ২০২৫-২৬ সেশনে ভর্তির আবেদনের সময়সীমা বর্ধিতকরণ সংক্রান্ত বিজ্ঞপ্তি",
+    "kind": "pdf",
+    "score": 9,
+    "sameSite": true,
+    "id": "uftb:https://www.uftb.ac.bd/uploads/topics/17973340877924.pdf",
+    "universityId": "uftb",
+    "shortName": "UFTB",
+    "downloaded": false
+  },
+  {
+    "url": "https://www.bmu.ac.bd/notice/2040?from=all",
+    "foundOn": "https://www.bmu.ac.bd/",
+    "foundAt": "2026-12-15T22:08:59.991Z",
+    "title": "15 Dec 2026 FCPS-II January-2027 Session Admission Notice (Faculty of Surgery) NEW",
+    "kind": "page",
+    "score": 10,
+    "sameSite": true,
+    "id": "bmu-med:https://www.bmu.ac.bd/notice/2040?from=all",
+    "universityId": "bmu-med",
+    "shortName": "BMU",
+    "downloaded": false
   }
 ]
