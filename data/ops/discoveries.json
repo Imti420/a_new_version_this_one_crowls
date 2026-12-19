@@ -3339,5 +3339,18 @@
     "universityId": "bmu-med",
     "shortName": "BMU",
     "downloaded": false
+  },
+  {
+    "url": "https://result.ewubd.edu/spring2027/Admission%20RESULT%20for%20Spring%202027_MDS.pdf",
+    "foundOn": "https://result.ewubd.edu/",
+    "foundAt": "2026-12-19T12:57:16.361Z",
+    "title": "View",
+    "kind": "pdf",
+    "score": 5,
+    "sameSite": true,
+    "id": "ewu:https://result.ewubd.edu/spring2027/Admission%20RESULT%20for%20Spring%202027_MDS.pdf",
+    "universityId": "ewu",
+    "shortName": "EWU",
+    "downloaded": false
   }
 ]
