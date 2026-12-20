@@ -3365,5 +3365,31 @@
     "universityId": "rub",
     "shortName": "RUB",
     "downloaded": false
+  },
+  {
+    "url": "https://jnu.ac.bd/newsite/newsdetails/139507",
+    "foundOn": "https://www.jnu.ac.bd/",
+    "foundAt": "2026-12-20T17:58:20.303Z",
+    "title": "গণিত বিভাগের এমএসসি (প্রফেশনাল প্রোগ্রাম)-এর ১১তম (স্প্রিং ২০২৭) ব্যাচের ভর্তি পরীক্ষা অনুষ্ঠিত",
+    "kind": "page",
+    "score": 10,
+    "sameSite": true,
+    "id": "jnu:https://jnu.ac.bd/newsite/newsdetails/139507",
+    "universityId": "jnu",
+    "shortName": "JnU",
+    "downloaded": false
+  },
+  {
+    "url": "https://jnu.ac.bd/newsite/newsdetails/139506",
+    "foundOn": "https://www.jnu.ac.bd/",
+    "foundAt": "2026-12-20T17:58:22.110Z",
+    "title": "ইংরেজি বিভাগের এমএ (প্রফেশনাল প্রোগ্রাম)-এর ২২তম (স্প্রিং ২০২৭) ব্যাচের ভর্তি পরীক্ষা অনুষ্ঠিত",
+    "kind": "page",
+    "score": 10,
+    "sameSite": true,
+    "id": "jnu:https://jnu.ac.bd/newsite/newsdetails/139506",
+    "universityId": "jnu",
+    "shortName": "JnU",
+    "downloaded": false
   }
 ]
