@@ -3352,5 +3352,18 @@
     "universityId": "ewu",
     "shortName": "EWU",
     "downloaded": false
+  },
+  {
+    "url": "https://rub.ac.bd/about-us.php?page=job-circular",
+    "foundOn": "https://www.rub.ac.bd/",
+    "foundAt": "2026-12-20T07:17:20.034Z",
+    "title": "|| রবীন্দ্র বিশ্ববিদ্যালয়, বাংলাদেশ-এর শিক্ষক ও কর্মচারী নিয়োগ বিজ্ঞপ্তি (১৬/০৯/২০২৫) ||",
+    "kind": "page",
+    "score": 4,
+    "sameSite": true,
+    "id": "rub:https://rub.ac.bd/about-us.php?page=job-circular",
+    "universityId": "rub",
+    "shortName": "RUB",
+    "downloaded": false
   }
 ]
