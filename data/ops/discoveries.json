@@ -3391,5 +3391,57 @@
     "universityId": "jnu",
     "shortName": "JnU",
     "downloaded": false
+  },
+  {
+    "url": "https://hstu.ac.bd/uploads/admission_2027/admission_circular_2027.pdf",
+    "foundOn": "https://www.hstu.ac.bd/",
+    "foundAt": "2026-12-21T11:16:47.996Z",
+    "title": "Undergraduate Admission Circular 2027",
+    "kind": "pdf",
+    "score": 23,
+    "sameSite": true,
+    "id": "hstu:https://hstu.ac.bd/uploads/admission_2027/admission_circular_2027.pdf",
+    "universityId": "hstu",
+    "shortName": "HSTU",
+    "downloaded": false
+  },
+  {
+    "url": "https://iau.edu.bd/?feed=rss2",
+    "foundOn": "https://iau.edu.bd/",
+    "foundAt": "2026-12-21T11:21:50.374Z",
+    "title": "RSS or Atom feed",
+    "kind": "feed",
+    "score": 4,
+    "sameSite": true,
+    "id": "iau:https://iau.edu.bd/?feed=rss2",
+    "universityId": "iau",
+    "shortName": "IAU",
+    "downloaded": false
+  },
+  {
+    "url": "https://iau.edu.bd/?feed=comments-rss2",
+    "foundOn": "https://iau.edu.bd/",
+    "foundAt": "2026-12-21T11:21:50.374Z",
+    "title": "RSS or Atom feed",
+    "kind": "feed",
+    "score": 4,
+    "sameSite": true,
+    "id": "iau:https://iau.edu.bd/?feed=comments-rss2",
+    "universityId": "iau",
+    "shortName": "IAU",
+    "downloaded": false
+  },
+  {
+    "url": "https://www.ru.ac.bd/wp-content/uploads/2026/12/MPhil_PhD-Admission_159th_28.10.2026.pdf",
+    "foundOn": "https://www.ru.ac.bd/blog/notice/%e0%a6%b0%e0%a6%be%e0%a6%9c%e0%a6%b6%e0%a6%be%e0%a6%b9%e0%a7%80-%e0%a6%ac%e0%a6%bf%e0%a6%b6%e0%a7%8d%e0%a6%ac%e0%a6%ac%e0%a6%bf%e0%a6%a6%e0%a7%8d%e0%a6%af%e0%a6%be%e0%a6%b2%e0%a6%af%e0%a6%bc-20/",
+    "foundAt": "2026-12-21T11:24:40.834Z",
+    "title": "View / Download Circular",
+    "kind": "pdf",
+    "score": 9,
+    "sameSite": true,
+    "id": "ru:https://www.ru.ac.bd/wp-content/uploads/2026/12/MPhil_PhD-Admission_159th_28.10.2026.pdf",
+    "universityId": "ru",
+    "shortName": "RU",
+    "downloaded": false
   }
 ]
