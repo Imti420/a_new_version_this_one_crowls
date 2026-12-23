@@ -3456,5 +3456,31 @@
     "universityId": "uap",
     "shortName": "UAP",
     "downloaded": false
+  },
+  {
+    "url": "https://www.uap-bd.edu/admission-test-results/lhr_final_f26_23122026.pdf",
+    "foundOn": "https://www.uap-bd.edu/admission_test_results.php",
+    "foundAt": "2026-12-23T15:21:36.544Z",
+    "title": "LLB (Honours) LLB (Honours) - Final Result NEW",
+    "kind": "pdf",
+    "score": 5,
+    "sameSite": true,
+    "id": "uap:https://www.uap-bd.edu/admission-test-results/lhr_final_f26_23122026.pdf",
+    "universityId": "uap",
+    "shortName": "UAP",
+    "downloaded": false
+  },
+  {
+    "url": "https://www.uap-bd.edu/admission-test-results/lhr_waiting_f26_23122026.pdf",
+    "foundOn": "https://www.uap-bd.edu/admission_test_results.php",
+    "foundAt": "2026-12-23T15:21:36.544Z",
+    "title": "LLB (Honours) LLB (Honours) - Waiting List NEW",
+    "kind": "pdf",
+    "score": 5,
+    "sameSite": true,
+    "id": "uap:https://www.uap-bd.edu/admission-test-results/lhr_waiting_f26_23122026.pdf",
+    "universityId": "uap",
+    "shortName": "UAP",
+    "downloaded": false
   }
 ]
