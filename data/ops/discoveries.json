@@ -3482,5 +3482,31 @@
     "universityId": "uap",
     "shortName": "UAP",
     "downloaded": false
+  },
+  {
+    "url": "https://gau.edu.bd/wp-content/uploads/2015/08/MS_PhD-admission-result-notice_Aut-2026-Term_compressed-2.pdf",
+    "foundOn": "https://gau.edu.bd/",
+    "foundAt": "2026-12-24T14:35:39.743Z",
+    "title": "MS PhD Admission Result Autumn 2026 Term",
+    "kind": "pdf",
+    "score": 6,
+    "sameSite": true,
+    "id": "gau:https://gau.edu.bd/wp-content/uploads/2015/08/MS_PhD-admission-result-notice_Aut-2026-Term_compressed-2.pdf",
+    "universityId": "gau",
+    "shortName": "GAU",
+    "downloaded": false
+  },
+  {
+    "url": "https://www.uap-bd.edu/admission-test-results/mce_f26_24122026.pdf",
+    "foundOn": "https://www.uap-bd.edu/admission_test_results.php",
+    "foundAt": "2026-12-24T14:40:54.863Z",
+    "title": "MCE Master of Science in Civil Engineering - Final Result NEW",
+    "kind": "pdf",
+    "score": 5,
+    "sameSite": true,
+    "id": "uap:https://www.uap-bd.edu/admission-test-results/mce_f26_24122026.pdf",
+    "universityId": "uap",
+    "shortName": "UAP",
+    "downloaded": false
   }
 ]
