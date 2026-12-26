@@ -3508,5 +3508,31 @@
     "universityId": "uap",
     "shortName": "UAP",
     "downloaded": false
+  },
+  {
+    "url": "https://www.bmu.ac.bd/notice/2049?from=all",
+    "foundOn": "https://www.bmu.ac.bd/",
+    "foundAt": "2026-12-26T09:47:35.821Z",
+    "title": "26 Dec 2026 জানুয়ারী ২০২৭ ইং সেশনে এফসিপিএস (সাব- স্পেশালিটি) ভর্তি বিজ্ঞপ্তি - সার্জারী অনুষদ NEW",
+    "kind": "page",
+    "score": 13,
+    "sameSite": true,
+    "id": "bmu-med:https://www.bmu.ac.bd/notice/2049?from=all",
+    "universityId": "bmu-med",
+    "shortName": "BMU",
+    "downloaded": false
+  },
+  {
+    "url": "https://web.iiuc.ac.bd/assets/admission/test_result/106Results-Bachelor-Programs-Spring-2027-1st.pdf",
+    "foundOn": "https://web.iiuc.ac.bd/home/test-result",
+    "foundAt": "2026-12-26T09:52:47.930Z",
+    "title": "Click for download",
+    "kind": "pdf",
+    "score": 5,
+    "sameSite": true,
+    "id": "iiuc:https://web.iiuc.ac.bd/assets/admission/test_result/106Results-Bachelor-Programs-Spring-2027-1st.pdf",
+    "universityId": "iiuc",
+    "shortName": "IIUC",
+    "downloaded": false
   }
 ]
