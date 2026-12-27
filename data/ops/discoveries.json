@@ -3534,5 +3534,31 @@
     "universityId": "iiuc",
     "shortName": "IIUC",
     "downloaded": false
+  },
+  {
+    "url": "https://www.bmu.ac.bd/notice/2053?from=all",
+    "foundOn": "https://www.bmu.ac.bd/",
+    "foundAt": "2026-12-27T09:27:47.055Z",
+    "title": "27 Dec 2026 Admission Notice for FCPS Part-II, January 2027 Session (Faculty of Medicine &amp; Paediatrics) NEW",
+    "kind": "page",
+    "score": 10,
+    "sameSite": true,
+    "id": "bmu-med:https://www.bmu.ac.bd/notice/2053?from=all",
+    "universityId": "bmu-med",
+    "shortName": "BMU",
+    "downloaded": false
+  },
+  {
+    "url": "https://jnu.ac.bd/newsite/newsdetails/139533",
+    "foundOn": "https://www.jnu.ac.bd/",
+    "foundAt": "2026-12-27T09:33:52.523Z",
+    "title": "জগন্নাথ বিশ্ববিদ্যালয়ের ভর্তি পরীক্ষা ও দ্বিতীয় সমাবর্তন সুষ্ঠুভাবে আয়োজনের লক্ষ্যে শৃঙ্খলা ও নিরাপত্তা উপ-কমিটির সভা অনুষ্ঠিত",
+    "kind": "page",
+    "score": 10,
+    "sameSite": true,
+    "id": "jnu:https://jnu.ac.bd/newsite/newsdetails/139533",
+    "universityId": "jnu",
+    "shortName": "JnU",
+    "downloaded": false
   }
 ]
