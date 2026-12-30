@@ -3560,5 +3560,18 @@
     "universityId": "jnu",
     "shortName": "JnU",
     "downloaded": false
+  },
+  {
+    "url": "https://www.cmu.edu.bd/news-events-notices/359",
+    "foundOn": "https://www.cmu.edu.bd/",
+    "foundAt": "2026-12-30T10:02:23.745Z",
+    "title": "এমডি-ফেইজ -এ(ইনফেকশাস ডিজিজেস ও ট্রপিক্যাল মেডিসিন) জানুয়ারী-২০২৭ইং এ অনুষ্ঠিতব্য পরীক্ষার আবেদন ফরম পূরনের বিজ্ঞপ্তি",
+    "kind": "page",
+    "score": 4,
+    "sameSite": true,
+    "id": "cmu:https://www.cmu.edu.bd/news-events-notices/359",
+    "universityId": "cmu",
+    "shortName": "CMU",
+    "downloaded": false
   }
 ]
