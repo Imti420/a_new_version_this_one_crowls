@@ -3573,5 +3573,18 @@
     "universityId": "cmu",
     "shortName": "CMU",
     "downloaded": false
+  },
+  {
+    "url": "https://aust.edu/notice/3554",
+    "foundOn": "https://www.aust.edu/",
+    "foundAt": "2026-12-30T17:33:27.473Z",
+    "title": "CORRIGENDUM OF TENDER NOTICE",
+    "kind": "page",
+    "score": 6,
+    "sameSite": true,
+    "id": "aust:https://aust.edu/notice/3554",
+    "universityId": "aust",
+    "shortName": "AUST",
+    "downloaded": false
   }
 ]
