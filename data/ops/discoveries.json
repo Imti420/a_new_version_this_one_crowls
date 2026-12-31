@@ -3586,5 +3586,18 @@
     "universityId": "aust",
     "shortName": "AUST",
     "downloaded": false
+  },
+  {
+    "url": "https://aust.edu/notice/3555",
+    "foundOn": "https://www.aust.edu/",
+    "foundAt": "2026-12-31T10:50:56.573Z",
+    "title": "Job Circular - Ad-hoc Lecturer (Grade-II) in Economics, Department of Arts and Sciences",
+    "kind": "page",
+    "score": 5,
+    "sameSite": true,
+    "id": "aust:https://aust.edu/notice/3555",
+    "universityId": "aust",
+    "shortName": "AUST",
+    "downloaded": false
   }
 ]
