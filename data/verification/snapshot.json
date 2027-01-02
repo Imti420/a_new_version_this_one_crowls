@@ -2,18 +2,18 @@
   "version": 1,
   "sources": {
     "site-du": {
-      "contentHash": "19c40089cabfc0cfb212296c3c682c39fb737e1ec1ed711a09fb43784b655cc7",
+      "contentHash": "fac1e3335581ad05573c9f01cf852f253f2cfd996e154e7e2134599ab803ca9f",
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2027-01-01T19:19:24.863Z",
+      "checkedAt": "2027-01-02T04:26:19.099Z",
       "httpStatus": 200,
       "finalUrl": "https://www.du.ac.bd/"
     },
     "site-ru": {
-      "contentHash": "1d54710f6409a7c74245e1683b04a3501e50284839da3d18ea99c26044859c5a",
+      "contentHash": "fd5a698ea7de2c8ac48ca92a23296ee5cc224470470a8ea4878022997c936452",
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2027-01-01T19:19:24.863Z",
+      "checkedAt": "2027-01-02T04:26:19.099Z",
       "httpStatus": 200,
       "finalUrl": "https://www.ru.ac.bd/"
     },
@@ -21,7 +21,7 @@
       "contentHash": "88dee5d5a24b63b58eaa0c03bc3e17d56c0ebb2c975daea4406447b5ae913e8b",
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2027-01-01T19:19:24.863Z",
+      "checkedAt": "2027-01-02T04:26:19.099Z",
       "httpStatus": 200,
       "finalUrl": "https://www.juniv.edu/"
     },
